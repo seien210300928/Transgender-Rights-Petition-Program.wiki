@@ -5,7 +5,7 @@ Thank you for clicking on this web page, which is a summary of the “Transgende
 
 详细计划请看向下面的文档【请愿计划介绍】。如果您不是很了解跨性别群体，那么您可以看向下面的文档【跨性别者的相关概念与处境】
 
-For a detailed plan, see the document below, "Plan Introduction." If you don't know much about the transgender community, you can look at the following document, "Concepts and Situations for Transgender People"
+For a detailed plan, see the document below, "Introduction to the Plan" If you don't know much about the transgender community, you can look at the following document, "Concepts and Situations for Transgender People"
  
 **注意** :全网站仅为建议提议，不干涉国家任何决定。帮助与否取决于是否自愿
 
