@@ -47,6 +47,6 @@
 47.  Forbes. Harry Potter Stars And Fan Community Reject J.K. Rowling’sStatement On ‘Trans Activism’ And Gender Identity[EB/OL]. [2020-07-12]. https://www.forbes.com/sites/emmapocock/2020/06/23/harry-potter-stars--fan-community-reject-jk-rowlings-statement-on-trans-activism-and-gender-identity/#241f48b8295d.html.
 48.  豆瓣. 有性无别[EB/OL]. [2020-07-12].https://movie.douban.com/subject/26954005/. html.
 49.  豆瓣. 普通女人[EB/OL]. [2020-07-12].https://movie.douban.com/subject/26627754/. html.
-50.  百度百科.[2021-08-28].https://baike.baidu.com/item/%E8%B7%A8%E6%80%A7%E5%88%AB/6234644#1_1
+50.  百度百科_全球领先的中文百科全书.[2021-08-28].https://baike.baidu.com/
 51.  《如果早知道男生也会被性侵》性教育短片
 52.  萌娘百科 万物皆可萌的百科全书.[2021-08-29].https://zh.moegirl.org.cn/Mainpage
