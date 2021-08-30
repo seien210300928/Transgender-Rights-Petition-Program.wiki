@@ -1,7 +1,7 @@
 # 跨性别权利 权益政策联名群众建议计划 Transgender Rights Petition Program
-感谢您点开这个网址，这个网页为“跨性别权利/权益请愿计划”的概要，如果您在阅读以下资料后支持我们的提议，就请在『lssues』页面【开启的】的一栏下的指定区域留下您的信息，也可以留下您的问题。
+感谢您点开这个网址，这个网页为“跨性别权利/权益请愿计划”的概要，如果您在阅读以下资料后支持我们的提议，就请在『lssues』页面【开启的】的一栏下的【项目支持者留言区域】留下您的信息，也可以在【提问区】留下您的问题。
 
-Thank you for clicking on this web page, which is a summary of the “Transgender Rights Petition Program”, and if you support our proposal after reading the following, please leave your information in the designated area under the "lssues" page , which is open, or you can leave your questions.
+Thank you for clicking on this website. This page is a summary of the "Transgender Rights/Equity Petition Program". If you support our proposal after reading the following information, please click on the "lssues" page under the [open] column  [Message area for project supporters] Leave your message, or you can leave your questions in the [Question Area].
 
 详细计划请看向下面的文档【请愿计划介绍】。如果您不是很了解跨性别群体，那么您可以看向下面的文档【跨性别者的相关概念与处境】
 
